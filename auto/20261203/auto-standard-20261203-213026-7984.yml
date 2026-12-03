@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 21:30:26
+environment: production
+
+service:
+  name: wgafmhqs
+  port: 3704
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 45
+  quality: standard
