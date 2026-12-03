@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:54:51
+environment: development
+
+service:
+  name: cqtzbeid
+  port: 3276
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 56
+  quality: standard
