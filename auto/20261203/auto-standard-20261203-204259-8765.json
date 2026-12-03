@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-03T20:42:59",
+                     "branch":  "feature/fix-service-7833",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  5564,
+                 "type":  "user",
+                 "payload":  "rGWzDtAjPSifZHUMXvYyaIEcpVTbCmdl",
+                 "priority":  2,
+                 "status":  "active"
+             }
+}
