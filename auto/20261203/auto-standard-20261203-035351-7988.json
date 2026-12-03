@@ -1,0 +1,16 @@
+{
+    "metadata": {
+        "generated": "2026-12-03T03:53:51",
+        "branch": "release/optimize-service-8241",
+        "version": "1.75.7",
+        "quality": "standard"
+    },
+    "data": {
+        "id": 933,
+        "type": "user",
+        "payload": "EGlWvqtYOiHAbsSTKXmuVwjgMJCPfxZy",
+        "priority": 2
+,
+        "status": "inactive"
+    }
+}
