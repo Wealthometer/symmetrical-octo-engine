@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 21:24:05
+environment: development
+
+service:
+  name: wibqcdax
+  port: 3258
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 25
+  quality: standard
