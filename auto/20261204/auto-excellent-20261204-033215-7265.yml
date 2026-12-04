@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:32:15
+environment: production
+
+service:
+  name: hqzxrlet
+  port: 3280
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 46
+  quality: excellent
