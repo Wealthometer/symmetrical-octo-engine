@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:17:10
+environment: staging
+
+service:
+  name: zpamebxi
+  port: 3626
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 52
+  quality: excellent
