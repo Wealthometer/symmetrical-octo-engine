@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T05:19:58",
+                     "branch":  "hotfix/fix-handler-7286",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  7270,
+                 "type":  "metric",
+                 "payload":  "XbYkwaPZiqpBvyrVOtLmKAMFuDofGdje",
+                 "priority":  4
+             }
+}
