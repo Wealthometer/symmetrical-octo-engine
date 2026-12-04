@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:42:51
+environment: development
+
+service:
+  name: lpqrveax
+  port: 3754
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 29
+  quality: excellent
